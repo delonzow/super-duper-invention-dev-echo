@@ -2,7 +2,16 @@
 > fun game where you fight to survive!
 
 ## authorship
-- [Delonzo Weaver](https://github.com/delonzow), October 8th 2026, Version 1.0
+- [Delonzo Weaver](https://github.com/delonzow), November 30th 2026, Version 1.0
+
+## SSH Access Verification
+
+I successfully connected to my GCP VM from my
+local Windows computer using an ED25519 SSH key.
+
+My public key was configured through GCP VM metadata.
+
+- [SSH Verification Issue](https://github.com/delonzow/super-duper-invention-dev-echo/issues/1))
 
 ## user story 
 - **as a gamer**
