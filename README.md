@@ -1,4 +1,4 @@
-# Worm Simulator (urban-umbrella-dev-charlie)
+# Worm Simulator deployed through GCP (super-duper-invention-dev-echo) 
 > fun game where you fight to survive!
 
 ## authorship
