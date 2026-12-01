@@ -14,7 +14,7 @@ local Windows computer using an ED25519 SSH key.
 
 My public key was configured through GCP VM metadata.
 
-- [SSH Verification Issue](https://github.com/delonzow/super-duper-invention-dev-echo/issues/1))
+- [SSH Verification Issue](https://github.com/delonzow/super-duper-invention-dev-echo/issues/1)
 
 ## user story 
 - **as a gamer**
