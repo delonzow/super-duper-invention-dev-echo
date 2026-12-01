@@ -3,6 +3,9 @@
 
 ## authorship
 - [Delonzo Weaver](https://github.com/delonzow), November 30th 2026, Version 1.0
+- Production App: [https://delo.barrycumbie.com/](https://delo.barrycumbie.com/)
+- GCP IP Address: 35.222.6.33
+- GitHub repository: [https://github.com/delonzow/super-duper-invention-dev-echo](https://github.com/delonzow/super-duper-invention-dev-echo)
 
 ## SSH Access Verification
 
